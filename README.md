@@ -20,6 +20,7 @@ HR Analytics
 Cleaned and organized the dataset
 Created new calculated columns to support analysis
 Ensured data consistency for accurate results
+
 📐 Data Analysis & Logic Applied
 
 The following calculations and HR logic were implemented:
@@ -33,6 +34,7 @@ Assigned Ranking to candidates based on weighted score
 Created Final Status Column to determine:
 Hired
 Not Hired
+
 📊 Summary Insights
 Total number of applicants
 Number of candidates who passed and failed the drug test
@@ -49,11 +51,13 @@ Candidates with higher weighted scores had a higher chance of being hired
 Drug test results played a critical role in final decisions
 Only a portion of applicants met all hiring requirements
 Ranking helped in identifying top-performing candidates
+
 💡 Recommendations
 Maintain structured evaluation criteria for fair hiring
 Focus on top-ranked candidates for efficiency
 Use automated scoring models for future recruitment
 Continuously review hiring criteria for improvement
+
 📎 Files Included
 HR Employee Dataset (Excel)
 Analysis File
