@@ -1,4 +1,5 @@
 HR Employee Recruitment Analysis (Excel Project)
+
  Project Overview
 
 This project focuses on analyzing job applicant data to support HR recruitment decisions using Microsoft Excel. The goal was to evaluate candidates based on defined criteria and determine which applicants should be hired using a data-driven approach.
@@ -53,6 +54,7 @@ Only a portion of applicants met all hiring requirements
 Ranking helped in identifying top-performing candidates
 
  Recommendations
+ 
 Maintain structured evaluation criteria for fair hiring
 Focus on top-ranked candidates for efficiency
 Use automated scoring models for future recruitment
