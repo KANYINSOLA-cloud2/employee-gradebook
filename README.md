@@ -18,9 +18,8 @@ The dataset contains information about applicants, including:
 
 ## Tools Used
 - Microsoft Excel
-- Data Cleaning
-- Data Analysis
-- HR Analytics
+- Data Cleaning (Power query)
+  
 
 ---
 
